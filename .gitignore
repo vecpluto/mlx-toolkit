@@ -1,1 +1,7 @@
 target/
+
+# Local scratch area: store local models, converted outputs, and other
+# working files here. Everything inside is ignored except the .gitkeep
+# placeholder that keeps the directory tracked.
+local/*
+!local/.gitkeep
